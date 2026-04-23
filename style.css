@@ -1,0 +1,172 @@
+* {
+    margin: opx;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+body {
+    background-color: #ccf4fe;
+}
+
+/* nav bar */
+.nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 2px 3px 5px #e6e3dc;
+    padding: 10px 10px;
+
+}
+
+.nav img {
+    width: 250px;
+    height: 100px;
+}
+
+.list {
+    display: flex;
+    list-style: none;
+
+
+}
+
+.list li {
+    margin-left: 60px;
+
+
+
+
+}
+
+.list li a {
+    list-style: none;
+    color: #3e4c4e;
+    text-decoration: none;
+    box-shadow: #439cb4;
+    border-radius: 30px;
+    padding: 15px 25px;
+    font-size: 20px;
+
+}
+
+.list li a:hover {
+    background-color: transparent;
+    color: #005ae6;
+    border: 1px solid #9ac5f0;
+    transition: 0.15s ease-in-out;
+}
+
+.btn {
+    background-color: #1e1e1e;
+    background-color: ;
+    padding: 8px 28px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 25px;
+    margin-right: 10px;
+    color: white;
+}
+
+.btn2 {
+    background-color: #1e1e1e;
+    padding: 8px 28px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 25px;
+    margin-right: 10px;
+    color: white;
+    text-align: center;
+}
+
+.btn:hover,
+.btn2:hover {
+    background-color: transparent;
+    color: white;
+    border: 1px solid #64e77a;
+    transition: 0.15s ease-in-out;
+}
+
+/* main */
+.hero {
+    padding-top: 70px;
+}
+
+.hero {
+    text-align: center;
+    max-width: 700;
+    margin: auto;
+}
+
+.hero1 {
+    background-color: #f3f3f3cc;
+    border-radius: 25px;
+    padding: 5px 5px;
+    font-size: 20px;
+}
+
+.hero h1 {
+    font-size: 30px;
+    line-height: 60px;
+    margin: 10px 0px;
+}
+
+.hero h4 {
+    font-size: 35px;
+    line-height: 60px;
+    margin: 20px 0px;
+}
+
+.how1 {
+    padding: 5px 15px;
+    background-color: #b80808;
+    border-radius: 25px;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 40px;
+    line-height: 60px;
+    cursor: pointer;
+    border: none;
+}
+
+.how {
+    padding: 5px 15px;
+    background-color: white;
+    border-radius: 25px;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 60px;
+    cursor: pointer;
+    border: none;
+
+}
+
+.how1 a,
+.how a {
+    text-decoration: none;
+    color: rgb(8, 8, 8);
+
+}
+
+.hero button {
+    border-radius: 25px;
+    border-color: #64e77a;
+    border: none;
+
+}
+
+.hero button:hover {
+    background-color: transparent;
+    color: #64e77a;
+    transition: 0.15s ease-in-out;
+    border: 1px solid #010102;
+}
+
+#freepik_stories-usability-testing {
+    width: 40%;
+    margin: 0px 570px;
+}
